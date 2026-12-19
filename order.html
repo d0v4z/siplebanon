@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Order ahead · Sip</title>
+<meta name="description" content="Send your Sip order on WhatsApp and pick it up at Gemmayzeh, Ramlet el Bayda or Naccache.">
+<meta name="theme-color" content="#F4F1EB">
+<link rel="canonical" href="https://siplebanon.vercel.app/order.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Order ahead · Sip">
+<meta property="og:description" content="Send your Sip order on WhatsApp and pick it up at Gemmayzeh, Ramlet el Bayda or Naccache.">
+<meta property="og:url" content="https://siplebanon.vercel.app/order.html">
+<meta property="og:image" content="https://siplebanon.vercel.app/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.png">
+<link rel="preload" href="fonts/archivo-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CafeOrCoffeeShop","name":"Sip","foundingDate":"2017","servesCuisine":"Specialty coffee, breakfast, brunch","priceRange":"$$","address":{"@type":"PostalAddress","streetAddress":"Building 341, Gemmayze","addressLocality":"Beirut","addressCountry":"LB"},"sameAs":["https://www.instagram.com/siplebanon/"]}</script>
+<!-- Analytics: paste the Microsoft Clarity snippet here (free). WhatsApp, call and order clicks are already pushed to dataLayer. -->
+</head>
+<body class="p-order">
+<a class="sr" href="#main">Skip to content</a>
+<div class="annc" data-annc hidden></div>
+<header class="hd"><div class="wrap">
+  <a class="logo" href="index.html" aria-label="Sip home">sip</a>
+  <nav class="nav"><a href="menu.html" data-en="Menu" data-ar="المنيو">Menu</a><a href="order.html" class=on data-en="Order ahead" data-ar="اطلب سلف">Order ahead</a><a href="index.html#branches" data-en="Branches" data-ar="الفروع">Branches</a><a href="index.html#story" data-en="Our story" data-ar="قصّتنا">Our story</a></nav>
+  <div class="tools"><button class="lang" type="button">عربي</button><a class="cartb" href="order.html" aria-label="Your order"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg><b data-count>0</b></a><button class="burger" type="button" aria-label="Menu" aria-expanded="false"><i></i><i></i></button></div>
+</div></header>
+<nav class="mob"><a href="menu.html" data-en="Menu" data-ar="المنيو">Menu</a><a href="order.html" data-en="Order ahead" data-ar="اطلب سلف">Order ahead</a><a href="index.html#branches" data-en="Branches" data-ar="الفروع">Branches</a><a href="index.html#story" data-en="Our story" data-ar="قصّتنا">Our story</a><a href="inhousemenu.html" data-en="Table menu" data-ar="منيو الطاولة">Table menu</a><p>Gemmayzeh · Ramlet el Bayda · Naccache · Cairo</p></nav>
+
+<main id="main" class="orderp">
+<section class="ptop"><div class="wrap">
+  <h1 class="t1" data-en="order ahead." data-ar="اطلب سلف.">order ahead.</h1>
+  <p data-en="Send it on WhatsApp, pick it up at the counter, pay when you collect." data-ar="ابعتو عالواتساب، استلمو عالكونتوار، وادفع وقت تستلم.">Send it on WhatsApp, pick it up at the counter, pay when you collect.</p>
+</div></section>
+<div class="wrap">
+<form id="ord" class="ord" onsubmit="return false">
+  <section class="obox rv"><h2 data-en="your order" data-ar="طلبك">your order</h2><div id="olines"></div><div class="otot"><span data-en="Total" data-ar="المجموع">Total</span><b data-ototal>$0</b></div><a class="lnk" href="menu.html"><span data-en="Add more from the menu" data-ar="زيد من المنيو">Add more from the menu</span><svg class="ic ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></section>
+  <section class="obox rv"><h2 data-en="pick it up at" data-ar="بتستلم من">pick it up at</h2><div class="opts" id="obranches"></div></section>
+  <section class="obox rv"><h2 data-en="when" data-ar="إيمتى">when</h2><div class="seg"><button type="button" data-when="0"><span data-en="ASAP" data-ar="بأسرع وقت">ASAP</span></button><button type="button" data-when="15"><span data-en="In 15 min" data-ar="بعد ١٥ د">In 15 min</span></button><button type="button" data-when="30"><span data-en="In 30 min" data-ar="بعد ٣٠ د">In 30 min</span></button></div></section>
+  <section class="obox rv">
+    <label class="fld"><span data-en="Your name" data-ar="اسمك">Your name</span><input id="oname" autocomplete="name"></label>
+    <label class="fld"><span data-en="Note (optional)" data-ar="ملاحظة (اختياري)">Note (optional)</span><input id="onote" data-ph-en="e.g. oat milk, extra hot" data-ph-ar="مثلاً حليب أوتلي، سخن كتير"></label>
+    <button class="btn pri big" id="osend" type="button"><svg class="ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg><span data-en="Send order on WhatsApp" data-ar="ابعت الطلب عالواتساب">Send order on WhatsApp</span></button>
+    <p class="fine" data-en="No payment online. You pay at the counter when you pick it up." data-ar="ما في دفع أونلاين. بتدفع عالكونتوار وقت تستلم.">No payment online. You pay at the counter when you pick it up.</p>
+  </section>
+</form>
+</div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="fbig"><span class="logo">sip</span><p data-en="Serving premium specialty coffee since 2017." data-ar="منقدّم قهوة مختصّة فاخرة من ٢٠١٧.">Serving premium specialty coffee since 2017.</p></div>
+  <div class="fcols">
+    <div><h4 data-en="Lebanon" data-ar="لبنان">Lebanon</h4><a href="https://www.google.com/maps/search/?api=1&query=Sip+Gemmayze+Beirut" target="_blank" rel="noopener" data-en="Gemmayzeh" data-ar="الجمّيزة">Gemmayzeh</a><a href="https://www.google.com/maps/search/?api=1&query=Padelbay+Farid+Trad+Street+Ramlet+El+Baida+Beirut" target="_blank" rel="noopener" data-en="Ramlet el Bayda" data-ar="الرملة البيضا">Ramlet el Bayda</a><a href="https://www.google.com/maps/search/?api=1&query=Sip+Naccache+Lebanon" target="_blank" rel="noopener" data-en="Naccache" data-ar="النقّاش">Naccache</a></div>
+    <div><h4 data-en="Egypt" data-ar="مصر">Egypt</h4><span data-en="Zamalek" data-ar="الزمالك">Zamalek</span><span data-en="Tahrir" data-ar="التحرير">Tahrir</span></div>
+    <div><h4 data-en="Sip" data-ar="Sip">Sip</h4><a href="menu.html" data-en="Menu" data-ar="المنيو">Menu</a><a href="order.html" data-en="Order ahead" data-ar="اطلب سلف">Order ahead</a><a href="inhousemenu.html" data-en="Table menu" data-ar="منيو الطاولة">Table menu</a><a href="https://www.instagram.com/siplebanon/" target="_blank" rel="noopener">Instagram</a></div>
+  </div>
+  <div class="by"><span dir="ltr">© 2026 Sip</span><span data-en='Website by <a href="https://yallawebsite.vercel.app" target="_blank" rel="noopener">Yalla Website</a>' data-ar='الموقع من <a href="https://yallawebsite.vercel.app" target="_blank" rel="noopener">Yalla Website</a>'>Website by <a href="https://yallawebsite.vercel.app" target="_blank" rel="noopener">Yalla Website</a></span></div>
+</div></footer>
+<script src="js/data.js"></script>
+<script src="js/live.js" data-site="sip"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
